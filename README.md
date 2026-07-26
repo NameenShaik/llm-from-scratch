@@ -13,7 +13,7 @@ Concepts and structure are learned from these two sources; the code in this repo
 ## Progress
 
 - [x] **Tokenizer** — text → tokens → vocabulary → token IDs, custom handling for unknown/out-of-vocabulary words, and a comparison against tiktoken's production BPE tokenizer
-- [] Positional embeddings
+- [ ] Positional embeddings
 - [ ] Self-attention / multi-head attention
 - [ ] Transformer block (attention + feed-forward + layer norm)
 - [ ] Full GPT architecture assembly
